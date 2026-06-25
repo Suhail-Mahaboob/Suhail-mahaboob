@@ -1,5 +1,6 @@
 # 🛰️ SYSTEM OPERVIEW: SUHAIL MAHABOOB
 
+[![GitHub stars](https://img.shields.io/github/stars/Suhail-Mahaboob/Suhail-Mahaboob?style=social)](https://github.com/Suhail-Mahaboob/Suhail-Mahaboob)
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=03666E&center=true&vCenter=true&width=600&lines=Robotics+%26+Autonomous+Systems;AI-Driven+Control+%2F+Computer+Vision;Embedded+C%2B%2B+%2F+Python+%2F+ROS;R%26D+Project+Lead" alt="Typing SVG" />
 </p>
