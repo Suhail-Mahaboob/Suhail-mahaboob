@@ -1,12 +1,12 @@
 # 🛰️ SYSTEM OPERVIEW: SUHAIL MAHABOOB
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F2FE&center=true&vCenter=true&width=600&lines=Robotics+%26+Autonomous+Systems;AI-Driven+Control+%2F+Computer+Vision;Embedded+C%2B%2B+%2F+Python+%2F+ROS;R%26D+Project+Lead" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=03666E&center=true&vCenter=true&width=600&lines=Robotics+%26+Autonomous+Systems;AI-Driven+Control+%2F+Computer+Vision;Embedded+C%2B%2B+%2F+Python+%2F+ROS;R%26D+Project+Lead" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Autonomous_Robotics_||_AI_Control-00F2FE?style=for-the-badge" alt="Focus Badge"/>
-  <img src="https://img.shields.io/badge/Affiliation-VIT--AP_University-00F2FE?style=for-the-badge" alt="Institution Badge"/>
+  <img src="https://img.shields.io/badge/Focus-Autonomous_Robotics_||_AI_Control-03666E?style=for-the-badge" alt="Focus Badge"/>
+  <img src="https://img.shields.io/badge/Affiliation-VIT--AP_University-03666E?style=for-the-badge" alt="Institution Badge"/>
 </p>
 
 ---
@@ -43,8 +43,8 @@
   </tr>
   <tr>
     <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="TensorFlow" />
-      <br><b>TensorFlow</b>
+      <img src="https://img.shields.io/badge/Autodesk-Fusion_360-orange?style=flat-square&logo=autodesk" height="32" alt="Fusion 360" />
+      <br><b>Fusion 360</b>
     </td>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="Arduino" />
@@ -65,6 +65,7 @@
   <summary><b>📐 Expand Secondary Tech Stack (Web & Tooling)</b></summary>
   <br>
   
+  * **Core ML Concepts:** TensorFlow (Basic machine learning pipelines).
   * **Languages:** Java, SQL, JavaScript, HTML/CSS, Kotlin.
   * **Frameworks/Libraries:** React, jQuery, Flutter.
   * **Design & Utilities:** Figma (UI/UX), Git, MS Office.
