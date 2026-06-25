@@ -1,21 +1,22 @@
-# 🛰️ SYSTEM OVERVIEW: SUHAIL MAHABOOB
+# 🛰️ SYSTEM OPERVIEW: SUHAIL MAHABOOB
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=03666E&center=true&vCenter=true&width=600&lines=Robotics+%26+Autonomous+Systems;Drone+Tech+%2F+Hardware+Integration;Embedded+C%2B%2B+%2F+ROS+%2F+Python;Building+Tech+With+Social+Impact" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F2FE&center=true&vCenter=true&width=600&lines=Robotics+%26+Autonomous+Systems;AI-Driven+Control+%2F+Computer+Vision;Embedded+C%2B%2B+%2F+Python+%2F+ROS;R%26D+Project+Lead" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Autonomous_Robotics_||_Drone_Systems-03666E?style=for-the-badge" alt="Focus Badge"/>
+  <img src="https://img.shields.io/badge/Focus-Autonomous_Robotics_||_AI_Control-00F2FE?style=for-the-badge" alt="Focus Badge"/>
+  <img src="https://img.shields.io/badge/Affiliation-VIT--AP_University-00F2FE?style=for-the-badge" alt="Institution Badge"/>
 </p>
 
 ---
 
-### 🚀 The Workshop (Core Focus)
-> **Engineering autonomous systems from the ground up.** I bridge the gap between complex algorithms and physical hardware, specializing in unmanned vehicles, multi-sensor fusion, and rapid hardware prototyping.
+### 🚀 The Mission Control
+> **Computer Science & Engineering student specializing in the intersection of AI, Embedded Systems, and Robotics.** I focus on building intelligent, multi-terrain autonomous vehicles designed to solve high-stakes, real-world problems.
 
-*   🛸 **Unmanned Aerial & Ground Vehicles:** Developing intelligent, multi-environment hybrid systems designed for tactical navigation and response.
-*   🔥 **Sensors & Perception:** Implementing real-time hazard detection, live telemetry feeds, and spatial awareness using sensor fusion (Inertial, Thermal, Optical, GPS).
-*   ⚙️ **Rapid Prototyping:** Designing custom physical architecture, CAD structural modeling, and component manufacturing optimized for weight distribution and aerodynamics.
+*   🛸 **Autonomous Systems & UAVs:** Engineering next-generation convertible drone-rovers capable of structural adaptation across aerial, surface, and rugged terrain.
+*   🧠 **Perception & AI Control:** Implementing computer vision pipelines and sensor fusion algorithms to achieve real-time hazard detection, spatial mapping, and localized telemetry.
+*   👥 **Technical Leadership:** Actively directing AI and automation research, guiding rapid prototyping cycles, and organizing collaborative tech initiatives.
 
 ---
 
@@ -36,18 +37,18 @@
       <br><b>ROS</b>
     </td>
     <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
-      <br><b>Java</b>
+      <img src="https://skillicons.dev/icons?i=opencv" width="48" height="48" alt="OpenCV" />
+      <br><b>OpenCV</b>
     </td>
   </tr>
   <tr>
     <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="Kotlin" />
-      <br><b>Kotlin</b>
+      <img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="TensorFlow" />
+      <br><b>TensorFlow</b>
     </td>
     <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" />
-      <br><b>Flutter</b>
+      <img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="Arduino" />
+      <br><b>Arduino IDE</b>
     </td>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=raspberrypi" width="48" height="48" alt="Raspberry Pi" />
@@ -55,24 +56,41 @@
     </td>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
-      <br><b>Linux (Ubuntu)</b>
+      <br><b>Linux / Mac</b>
     </td>
   </tr>
 </table>
 
+<details>
+  <summary><b>📐 Expand Secondary Tech Stack (Web & Tooling)</b></summary>
+  <br>
+  
+  * **Languages:** Java, SQL, JavaScript, HTML/CSS, Kotlin.
+  * **Frameworks/Libraries:** React, jQuery, Flutter.
+  * **Design & Utilities:** Figma (UI/UX), Git, MS Office.
+</details>
+
 ---
 
-### 🛸 Featured Deployments
+### 🛸 Featured Deployments & R&D
 
-#### 1. Transformative Hybrid Drone-Rover
-*   **Concept:** An autonomous multi-environment vehicle designed to seamlessly transition between aerial flight and rugged ground traversal.
-*   **Tech Stack:** ROS, Python, Custom CAD & 3D Printed Prototyping.
-*   **Mechanics:** Unique transformation sequence converting standard propeller propulsion units into active drive tracks for continuous ground locomotion.
+#### 1. Multi-Terrain Convertible Drone (Terrain-Adaptive Control)
+*   **Concept:** A hybrid autonomous vehicle designed to adapt dynamically across aerial flight, ground surface movement, and tactical deployment.
+*   **Architecture:** Built utilizing OpenCV and Python for real-time visual tracking; currently leveraging a scaled physical prototype to collect multi-sensor inertial and telemetry data.
+*   **Core Impact:** Tailored for localized agricultural mapping, search-and-rescue scouting, and tactical surveillance.
 
-#### 2. Multi-Sensor Fire Safety & Rescue UAV
-*   **Concept:** A tactical response drone engineered for localized fire detection, live mapping, and emergency scouting.
-*   **Tech Stack:** ESP32-CAM, MPU6050 IMU, Flame Sensor Array, GPS Telemetry Module.
-*   **Core Logic:** Sensor-fusion algorithms for autonomous hazard plotting combined with a real-time live video broadcast feed.
+#### 2. AI & Sensor Fusion Deployments
+*   **Multi-Sensor Fire Safety UAV:** Tactical response platform integrating an ESP32-CAM, MPU6050 IMU, and localized flame-sensing arrays for automated threat identification.
+*   **Intelligent Systems Leadership:** As Research and Projects Lead at the Artificial Intelligence Club (JAIC), I directed research initiatives focusing on automated prototyping, algorithmic testing, and embedded architecture validation.
+
+<details>
+  <summary><b>💻 Expand Standard Software Implementations</b></summary>
+  <br>
+
+  * **Library Management System:** Automated relational data workflow backend built with Python and SQL.
+  * **Customer Relationship Tool:** Structured object-oriented programming module mapping modular client interactions.
+  * **Student Records Engine:** Lightweight data analysis toolkit optimized for parsing structured CSV datasets.
+</details>
 
 ---
 
@@ -89,6 +107,7 @@
 
 ---
 
-### 📡 Active Terminal
-* 💻 **Operating System environment:** Ubuntu Linux for core development & simulation.
-* 🛠️ **Design Philosophy:** Code shouldn't just run on a screen—it should move things in the real world.
+### 📡 Network Intercept
+* 🎓 **Academic Status:** B.Tech CSE Student at VIT-AP University (8.6 CGPA).
+* 🤝 **External Collaborations:** External Affairs Lead for the Computer Society of India (CSI).
+* 🔗 **Comms:** [LinkedIn](https://linkedin.com/in/suhail-mahaboob) | [Portfolio Website](https://suhail-resume.netlify.app/) 
