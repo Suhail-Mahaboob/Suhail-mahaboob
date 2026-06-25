@@ -1,11 +1,11 @@
 # 🛰️ SYSTEM OVERVIEW: SUHAIL MAHABOOB
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F2FE&center=true&vCenter=true&width=600&lines=Robotics+%26+Autonomous+Systems;Drone+Tech+%2F+Hardware+Integration;Embedded+C%2B%2B+%2F+ROS+%2F+Python;Building+Tech+With+Social+Impact" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=03666E&center=true&vCenter=true&width=600&lines=Robotics+%26+Autonomous+Systems;Drone+Tech+%2F+Hardware+Integration;Embedded+C%2B%2B+%2F+ROS+%2F+Python;Building+Tech+With+Social+Impact" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Autonomous_Robotics_||_Drone_Systems-00F2FE?style=for-the-badge&logoWidth=40" alt="Focus Badge"/>
+  <img src="https://img.shields.io/badge/Focus-Autonomous_Robotics_||_Drone_Systems-03666E?style=for-the-badge" alt="Focus Badge"/>
 </p>
 
 ---
@@ -43,15 +43,15 @@
   <tr>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="Kotlin" />
-      <br><b>Kotlin / Flutter</b>
+      <br><b>Kotlin</b>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" />
+      <br><b>Flutter</b>
     </td>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=raspberrypi" width="48" height="48" alt="Raspberry Pi" />
-      <br><b>Single Board</b>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="Arduino" />
-      <br><b>Microcontrollers</b>
+      <br><b>Raspberry Pi</b>
     </td>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
@@ -59,6 +59,20 @@
     </td>
   </tr>
 </table>
+
+---
+
+### 🛸 Featured Deployments
+
+#### 1. Transformative Hybrid Drone-Rover
+*   **Concept:** An autonomous multi-environment vehicle designed to seamlessly transition between aerial flight and rugged ground traversal.
+*   **Tech Stack:** ROS, Python, Custom CAD & 3D Printed Prototyping.
+*   **Mechanics:** Unique transformation sequence converting standard propeller propulsion units into active drive tracks for continuous ground locomotion.
+
+#### 2. Multi-Sensor Fire Safety & Rescue UAV
+*   **Concept:** A tactical response drone engineered for localized fire detection, live mapping, and emergency scouting.
+*   **Tech Stack:** ESP32-CAM, MPU6050 IMU, Flame Sensor Array, GPS Telemetry Module.
+*   **Core Logic:** Sensor-fusion algorithms for autonomous hazard plotting combined with a real-time live video broadcast feed.
 
 ---
 
@@ -77,9 +91,4 @@
 
 ### 📡 Active Terminal
 * 💻 **Operating System environment:** Ubuntu Linux for core development & simulation.
-* 🛠️ **Current Mission:** Pushing the boundaries of autonomous detection systems and refining responsive hardware-software loops.
-* ⚡ **Design Philosophy:** Code shouldn't just run on a screen—it should move things in the real world.
-
-<p align="right">
-  <img src="https://raw.githubusercontent.com/gayanvoice/github-profile-readme-github-activity-graph/master/src/images/themes/tokyonight.png" width="0" alt="Spacer" />
-</p>
+* 🛠️ **Design Philosophy:** Code shouldn't just run on a screen—it should move things in the real world.
